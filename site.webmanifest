@@ -1,0 +1,23 @@
+{
+  "name": "Hudson Santos Fotografia",
+  "short_name": "Hudson",
+  "start_url": "/",
+  "lang": "pt-BR",
+  "display": "standalone",
+  "theme_color": "#191919",
+  "background_color": "#191919",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
